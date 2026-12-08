@@ -3,7 +3,7 @@
 > 面向 Claude Code / Codex / ZCode 等编程 Agent,收录官方与社区高质量的开源技能(skill),以及 **Agent 上下文规范**资源——即写进 AGENTS.md / CLAUDE.md 等规则文件的工程规范、护栏与指令架构。
 >
 > 收录标准:官方出品或社区口碑明确、维护活跃、可直接取用,每条附中文点评。
-> 最后核对:2026-11(2026-09-28 扩充,2026-11-02 增补 ui-skills、jakubkrehel/skills 与 elvarofficial/teardown;star 为各条核对当日 GitHub API 快照,以仓库实况为准)。
+> 最后核对:2026-12(2026-09-28 扩充,2026-11-02 增补 ui-skills、jakubkrehel/skills 与 elvarofficial/teardown,2026-12-08 增补 janestreet/agent_skills;star 为各条核对当日 GitHub API 快照,以仓库实况为准)。
 
 ## 一、官方资源与开放标准
 
@@ -122,6 +122,7 @@
 - [K-Dense-AI/scientific-agent-skills](https://github.com/k-dense-ai/scientific-agent-skills) — 原 claude-scientific-skills,约 27.6k star:163 个科研技能,覆盖生物、化学、医学、基因组学等领域的专用库与数据库操作。
 - [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) — 约 51.7k star(MIT):面向技术营销人的技能库——CRO、文案、SEO、分析与增长工程,赞助披露透明。
 - [zLanqing/codex-claude-academic-skills](https://github.com/zLanqing/codex-claude-academic-skills) — 中文学术三件套(约 4.3k star,MIT):文献阅读 / PPT 生成、论文写作润色审稿、MATLAB / Python 科学计算与期刊级图表。
+- [janestreet/agent_skills](https://github.com/janestreet/agent_skills) — 量化交易机构 Jane Street 出品(约 17.7k star,MIT,2026-12-08 核对):目前仅含一个技能 socratic-tutor,以苏格拉底式提问把 LLM 变成严格的私人教师——靠追问逼出推理,而不是灌输。开课先把主题拆成 4-10 个子技能,用 3-5 道由易到难的诊断题定位起点(诊断结束前不教任何内容),再按 0-5 级技能地图(0 一无所知 → 5 能教别人 / 应对边界情况)逐项推进;教学循环一次只问一个问题、问完即止,答错不给答案而是抛出更小的追问暴露矛盾,2-3 次失败后才直接讲解并换角度复测,答对时偶尔唱反调施压、要求守得住正确答案;评级从严——等级靠表现赢得而非赠予,须 2 次以上独立检验且至少一次是无提示回忆,穿插无预警的间隔复习,复习失败即降级,5 级须能应对边界或对抗性问题并讲得足以教人,全程不奉承;全部子技能达标(默认 4/5,要求精通则 5/5)后做综合期末测评,不过关则回到循环;支持 show progress / harder / easier / just tell me 等指令,save state 可导出进度块粘贴到新会话续学;入口设意图确认护栏,一次性的"解释一下 X"不会误触发整套教学流程。纯提示词技能:单个 SKILL.md(约 5 KB),无捆绑脚本,把技能目录复制进 agent 的 skills 文件夹即可用,纯聊天机器人则直接粘贴 SKILL.md 正文。技能自 Jane Street 内部仓库导出,不接受新增技能或改动现有技能文本的 PR(仅欢迎 issue),自行改编请留存副本。
 - 中文网文 / 长篇创作:[zenstory-ai/oh-story-claudecode](https://github.com/zenstory-ai/oh-story-claudecode)(约 7.1k star,13 技能覆盖扫榜 → 拆文 → 大纲正文 → 去 AI 味 → 封面)与 [PenglongHuang/chinese-novelist-skill](https://github.com/PenglongHuang/chinese-novelist-skill)(约 3.2k star,10-50 章自动连载 + 创作记忆 + 自动校验)。
 - 金融投资方向可参考本仓库 [invest 插件](plugins/invest):A 股研究 9 技能(市场调研 / 公司研究 / 技术分析等)。
 
